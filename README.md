@@ -10,7 +10,15 @@ To develop a application to add animation to imageview,move,blink,fade,clockwise
 Android Studio(Latest Version)
 
 ## ALGORITHM:
-
+Start the application.
+Create a new Android project in Android Studio
+Design the user interface with an ImageView and buttons for Move, Blink, Fade, Clockwise, Zoom and Slide animations.
+Load an image into the ImageView.
+Initialize the required animation objects.
+Set click listeners for all animation buttons.
+Apply the corresponding animation when a button is clicked.
+Display the selected animation effect on the ImageView.
+Stop the application.
 
 
 ## PROGRAM:
@@ -314,5 +322,7 @@ zoom.xml
 
 
 ## RESULT
+Thus an application to add animation to imageview,move,blink,fade,clockwise,zoom,slide operation using Android Studio is developed and executed successfully.
+
 
 
